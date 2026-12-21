@@ -1,0 +1,7 @@
+numpy==1.26.4
+torch==2.5.1
+torchvision==0.20.1
+pyro-ppl==1.9.1
+pyroved==0.3.0
+matplotlib==3.9.2
+ipykernel==6.31.0
